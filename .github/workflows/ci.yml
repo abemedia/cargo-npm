@@ -46,3 +46,18 @@ jobs:
 
       - name: E2E Test
         run: cargo test --locked --test e2e -- --ignored --nocapture
+
+  msrv:
+    name: MSRV
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-hack
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Check
+        run: cargo hack check --rust-version --locked
