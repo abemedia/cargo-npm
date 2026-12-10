@@ -1,6 +1,6 @@
 [package]
 name = "cargo-npm"
-version = "0.1.5"
+version = "0.1.6"
 edition = "2024"
 rust-version = "1.91"
 description = "Package and distribute Rust CLI binaries as npm packages"
