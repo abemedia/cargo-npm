@@ -149,11 +149,7 @@ fn check_collisions(platforms: &[Platform]) -> Result<()> {
             "{}-{}-{}",
             platform.os,
             platform.cpu,
-            platform
-                .libc
-                .as_ref()
-                .map(Libc::to_string)
-                .unwrap_or_default(),
+            platform.libc.as_ref().map_or_default(Libc::to_string),
         );
         if let Some(existing) = seen.get(&key) {
             bail!(
