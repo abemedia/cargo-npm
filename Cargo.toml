@@ -7,6 +7,7 @@ description = "Package and distribute Rust CLI binaries as npm packages"
 repository = "https://github.com/abemedia/cargo-npm"
 license = "MIT"
 exclude = [".github/"]
+resolver = "2"
 
 [package.metadata.npm]
 prefix = "@cargo-npm/"
